@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>💰 Personal Budget Tracker</h2>
+
+        <div class="summary">
+            <p>Income: ₹<span id="income">0</span></p>
+            <p>Expenses: ₹<span id="expense">0</span></p>
+            <p><strong>Balance: ₹<span id="balance">0</span></strong></p>
+        </div>
+
+        <h3>Add Income</h3>
+        <input type="number" id="incomeInput" placeholder="Enter income">
+        <button onclick="addIncome()">Add Income</button>
+
+        <h3>Add Expense</h3>
+        <input type="text" id="expenseName" placeholder="Expense name">
+        <input type="number" id="expenseAmount" placeholder="Amount">
+        <button onclick="addExpense()">Add Expense</button>
+
+        <h3>Expense List</h3>
+        <ul id="expenseList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
